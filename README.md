@@ -1,6 +1,6 @@
 # k-cache-request
 
-K0697 · 请求作用域缓存 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0697 · 请求作用域缓存 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 请求作用域缓存，严格按 request_id 隔离条目，跨请求切换自动清空旧作用域防止跨租户串读。
 
@@ -11,7 +11,7 @@ K0697 · 请求作用域缓存 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import cache_request;`：
 
 ```sh
-k add kense-labs/k-cache-request --version "^0.1.0"
+k add kense-labs/k-cache-request --version "^0.1.1"
 k lock
 k audit
 ```
