@@ -1,7 +1,7 @@
 namespace cache_request;
 
 import std;
-import .internal.core;
+import .internal.cache_request_core;
 
 struct RequestCache {
     active_req: i64    = 0,
@@ -43,6 +43,6 @@ fn cache_request(c: RequestCache&, req_id: i64, key: i64, write_val: i64) -> Req
         c.vals[c.len] = write_val;
         c.len += 1;
     }
-    let _same = core::same_scope(c.active_req, req_id);
+    let _same = cache_request_core::same_scope(c.active_req, req_id);
     return ReqCacheReply { ok: true, rc: 0, reset_occurred: reset, hit: false, value: write_val };
 }
