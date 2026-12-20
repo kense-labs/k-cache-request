@@ -1,0 +1,8 @@
+{
+  "scope": "请求作用域缓存，严格按 request_id 隔离条目，跨请求切换自动清空旧作用域防止跨租户串读。",
+  "domain": "活跃请求号 1..2、新请求号 0..2 与键 1..2 共 24 组请求缓存隔离验证。",
+  "mutant": [
+    "    if c.active_req != req_id {",
+    "    if c.active_req == req_id {"
+  ]
+}
